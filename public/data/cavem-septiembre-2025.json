@@ -1,0 +1,460 @@
+{
+  "source_file": "/mnt/data/cavem-septiembre.pdf",
+  "mes": "Septiembre 2025",
+  "resumen": {},
+  "nuevos": {
+    "livianos_medianos": 32270,
+    "total_nuevos": 33521,
+    "camiones": 1251,
+    "por_tipo": {
+      "pasajeros": 9046,
+      "suv": 14400,
+      "camionetas": 6737,
+      "comerciales": 2087
+    },
+    "top_marcas": [
+      {
+        "marca": "1 Toyota",
+        "unidades": 2536
+      },
+      {
+        "marca": "Suzuki",
+        "unidades": 2407
+      },
+      {
+        "marca": "Hyundai",
+        "unidades": 2014
+      },
+      {
+        "marca": "Kia",
+        "unidades": 1959
+      },
+      {
+        "marca": "Peugeot",
+        "unidades": 1594
+      },
+      {
+        "marca": "Chevrolet",
+        "unidades": 1421
+      },
+      {
+        "marca": "Ford",
+        "unidades": 1353
+      },
+      {
+        "marca": "Volkswagen",
+        "unidades": 1310
+      },
+      {
+        "marca": "Mg",
+        "unidades": 1301
+      },
+      {
+        "marca": "Changan",
+        "unidades": 1294
+      },
+      {
+        "marca": "Mazda",
+        "unidades": 1186
+      },
+      {
+        "marca": "Mitsubishi",
+        "unidades": 1141
+      },
+      {
+        "marca": "Chery",
+        "unidades": 1061
+      },
+      {
+        "marca": "Citroen",
+        "unidades": 996
+      },
+      {
+        "marca": "Foton",
+        "unidades": 855
+      },
+      {
+        "marca": "Great Wall",
+        "unidades": 848
+      },
+      {
+        "marca": "Subaru",
+        "unidades": 690
+      },
+      {
+        "marca": "Jetour",
+        "unidades": 635
+      },
+      {
+        "marca": "Haval",
+        "unidades": 573
+      },
+      {
+        "marca": "Kgm",
+        "unidades": 505
+      },
+      {
+        "marca": "Jac",
+        "unidades": 499
+      },
+      {
+        "marca": "Dfm",
+        "unidades": 485
+      },
+      {
+        "marca": "Omoda",
+        "unidades": 422
+      },
+      {
+        "marca": "Geely",
+        "unidades": 403
+      },
+      {
+        "marca": "Nissan",
+        "unidades": 395
+      },
+      {
+        "marca": "1 Toyota",
+        "unidades": 18786
+      },
+      {
+        "marca": "Suzuki",
+        "unidades": 17459
+      },
+      {
+        "marca": "Hyundai",
+        "unidades": 15671
+      },
+      {
+        "marca": "Kia",
+        "unidades": 14349
+      },
+      {
+        "marca": "Chevrolet",
+        "unidades": 13615
+      },
+      {
+        "marca": "Peugeot",
+        "unidades": 12068
+      },
+      {
+        "marca": "Ford",
+        "unidades": 11461
+      },
+      {
+        "marca": "Great Wall",
+        "unidades": 9709
+      },
+      {
+        "marca": "Changan",
+        "unidades": 9096
+      },
+      {
+        "marca": "Mitsubishi",
+        "unidades": 9084
+      },
+      {
+        "marca": "Mazda",
+        "unidades": 7207
+      },
+      {
+        "marca": "Chery",
+        "unidades": 7180
+      },
+      {
+        "marca": "Mg",
+        "unidades": 6915
+      },
+      {
+        "marca": "Citroen",
+        "unidades": 5814
+      },
+      {
+        "marca": "Subaru",
+        "unidades": 5223
+      },
+      {
+        "marca": "Volkswagen",
+        "unidades": 5209
+      },
+      {
+        "marca": "Nissan",
+        "unidades": 5187
+      },
+      {
+        "marca": "Foton",
+        "unidades": 4679
+      },
+      {
+        "marca": "Maxus",
+        "unidades": 4666
+      },
+      {
+        "marca": "Jac",
+        "unidades": 4096
+      },
+      {
+        "marca": "Omoda",
+        "unidades": 3720
+      },
+      {
+        "marca": "Jetour",
+        "unidades": 3458
+      },
+      {
+        "marca": "Ram",
+        "unidades": 3201
+      },
+      {
+        "marca": "Kgm",
+        "unidades": 2565
+      },
+      {
+        "marca": "Geely",
+        "unidades": 2560
+      }
+    ]
+  },
+  "usados": {
+    "por_tipo": {
+      "pasajeros": 36149,
+      "suv": 24870,
+      "camionetas": 15187,
+      "comerciales": 5632
+    },
+    "top_marcas": [
+      {
+        "marca": "2023",
+        "unidades": 2024
+      },
+      {
+        "marca": "1 Chevrolet",
+        "unidades": 9617
+      },
+      {
+        "marca": "Hyundai",
+        "unidades": 7322
+      },
+      {
+        "marca": "Toyota",
+        "unidades": 6166
+      },
+      {
+        "marca": "Kia",
+        "unidades": 5997
+      },
+      {
+        "marca": "Nissan",
+        "unidades": 5835
+      },
+      {
+        "marca": "Suzuki",
+        "unidades": 5028
+      },
+      {
+        "marca": "Peugeot",
+        "unidades": 4273
+      },
+      {
+        "marca": "Mazda",
+        "unidades": 3377
+      },
+      {
+        "marca": "Ford",
+        "unidades": 3213
+      },
+      {
+        "marca": "Mitsubishi",
+        "unidades": 2927
+      },
+      {
+        "marca": "Volkswagen",
+        "unidades": 2717
+      },
+      {
+        "marca": "Citroen",
+        "unidades": 1711
+      },
+      {
+        "marca": "Chery",
+        "unidades": 1676
+      },
+      {
+        "marca": "Subaru",
+        "unidades": 1641
+      },
+      {
+        "marca": "Renault",
+        "unidades": 1445
+      },
+      {
+        "marca": "Ssangyong",
+        "unidades": 1231
+      },
+      {
+        "marca": "Mg",
+        "unidades": 1214
+      },
+      {
+        "marca": "Honda",
+        "unidades": 1180
+      },
+      {
+        "marca": "Bmw",
+        "unidades": 1096
+      },
+      {
+        "marca": "Changan",
+        "unidades": 1085
+      },
+      {
+        "marca": "Fiat",
+        "unidades": 1054
+      },
+      {
+        "marca": "Great Wall",
+        "unidades": 1024
+      },
+      {
+        "marca": "Mercedes Benz",
+        "unidades": 927
+      },
+      {
+        "marca": "Jac",
+        "unidades": 881
+      },
+      {
+        "marca": "Maxus",
+        "unidades": 855
+      },
+      {
+        "marca": "1 Chevrolet",
+        "unidades": 94607
+      },
+      {
+        "marca": "Hyundai",
+        "unidades": 70590
+      },
+      {
+        "marca": "Toyota",
+        "unidades": 60632
+      },
+      {
+        "marca": "Kia",
+        "unidades": 58286
+      },
+      {
+        "marca": "Nissan",
+        "unidades": 56890
+      },
+      {
+        "marca": "Suzuki",
+        "unidades": 53139
+      },
+      {
+        "marca": "Peugeot",
+        "unidades": 39309
+      },
+      {
+        "marca": "Mazda",
+        "unidades": 32263
+      },
+      {
+        "marca": "Ford",
+        "unidades": 29950
+      },
+      {
+        "marca": "Mitsubishi",
+        "unidades": 27152
+      },
+      {
+        "marca": "Volkswagen",
+        "unidades": 26207
+      },
+      {
+        "marca": "Citroen",
+        "unidades": 16150
+      },
+      {
+        "marca": "Subaru",
+        "unidades": 15426
+      },
+      {
+        "marca": "Chery",
+        "unidades": 14668
+      },
+      {
+        "marca": "Renault",
+        "unidades": 13775
+      },
+      {
+        "marca": "Ssangyong",
+        "unidades": 12270
+      },
+      {
+        "marca": "Mg",
+        "unidades": 11304
+      },
+      {
+        "marca": "Fiat",
+        "unidades": 11060
+      },
+      {
+        "marca": "Honda",
+        "unidades": 10964
+      },
+      {
+        "marca": "Bmw",
+        "unidades": 9969
+      },
+      {
+        "marca": "Mercedes Benz",
+        "unidades": 9552
+      },
+      {
+        "marca": "Changan",
+        "unidades": 9428
+      },
+      {
+        "marca": "Great Wall",
+        "unidades": 9310
+      },
+      {
+        "marca": "Jac",
+        "unidades": 8731
+      }
+    ]
+  },
+  "marcas_chinas": {
+    "top": [
+      {
+        "marca": "Great Wall 1033 932 1039 1123 1.141 1.122 1.406 1.065 848 9.709 \n2 Changan 1051 828 886 931 817 979 1.170 1.140 1.294 9.096 \n3 Chery 469 704 869 715 784 871 823 884 1.061 7.180 \n4 Mg 945 566 636 641 640 703 701 782 1.301 6.915 \n5 Foton 452 364 424 566 461 577 518 462 855 4.679 \n6 Maxus 564 509 455 915 524 458 522 327 392 4.666 \n7 Jac Motors 277 357 390 468 469 452 437 632 499 3.981 \n8 Omoda 343 328 393 369 455 446 431 527 422 3.714 \n9 Jetour 361 244 266 302 294 384 552 541 635 3.579 \n10 Geely 104 109 181 217 317 352 426 451 403 2.560 \n11 Jmc 291 194 196 278 236 231 280 304 260 2.270 \n12 Dfsk 260 202 207 253 241 240 256 263 158 2.080 \n13 Dfm 196 165 185 173 196 239 250 185 485 2.074 \n14 Grupo Gac 201 185 157 201 160 172 176 194 209 1.655 \n15 Haval 142 116 118 132 117 131 151 126 573 1.606 \n16 Byd 141 70 126 107 148 184 279 129 197 1.381 \n17 Jaecoo 57 67 71 85 102 77 147 110 217 933 \n18 Kyc 69 65 53 77 53 59 71 120 221 788 \n19 Kaiyi 66 43 45 59 116 86 73 81 74 643 \n20 Exceed 20 31 39 28 35 64 34 36 95 382 \n21 Karry 29 34 31 31 22 37 35 39 73 331 \n22 Shineray 29 31 30 28 35 31 35 35 65 319 \n23 Swm 44 25 35 35 21 22 25 29 49 285 \n24 Jim 29 9 27 31 31 35 43 27 28 260 \n25 Zx Auto 43 18 12 22 14 17 22 27 24 199 \nOtras 106 18 31 132 52 35 76 74 202 561\nTotal 7.322 6.214 6.902 7.919 7.481 8.004 8.939 8.590 10.640 72.011 \nEnero Febrero Marzo Abril Mayo Junio Julio Agosto Septiembre Octubre Noviembre Diciembreventa \nAnual\nMarcas Chinas 7.322 6.214 6.902 7.919 7.481 8.004 8.939 8.590 10.640 72.011 \nTotal Primeras 26.218",
+        "total_2025": 234939
+      }
+    ]
+  },
+  "regiones": {
+    "primeras_inscripciones": [
+      {
+        "region": "XV Arica y Parinacota",
+        "primeras_2025": 86,
+        "primeras_2024": 39
+      },
+      {
+        "region": "RM Metropolitana",
+        "primeras_2025": 20163,
+        "primeras_2024": 16354
+      },
+      {
+        "region": "VII Maule",
+        "primeras_2025": 829,
+        "primeras_2024": 730
+      },
+      {
+        "region": "XII Magallanes",
+        "primeras_2025": 352,
+        "primeras_2024": 235
+      }
+    ]
+  }
+}
