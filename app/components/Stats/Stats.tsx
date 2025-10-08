@@ -1,3 +1,5 @@
+import { toCurrencyCL } from "../../../lib/constants/utils";
+
 interface StatsProps {
     total: number;
     title?: string;
@@ -28,7 +30,7 @@ export const Stats = ({ total, title = "Ventas Totales" }: StatsProps) => {
             </div>
 
             <p className="mt-4 text-4xl font-extrabold text-gray-900">
-                {total.toLocaleString()}
+                {toCurrencyCL(total)}
             </p>
             {
                 title === "Total Septiembre 2025" ? (<div className="mt-2 flex items-center">
