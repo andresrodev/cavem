@@ -1,15 +1,19 @@
 import { BarChart, Bar, XAxis, YAxis, Tooltip, CartesianGrid, ResponsiveContainer, Cell } from "recharts";
-import Stats from "../Stats/Stats";
 import { COLORS } from "../../../lib/constants/colors";
 import { toCurrencyCL } from "../../../lib/constants/utils";
+import { Stats } from "../Stats/Stats"
+import { TypeSale } from "../../../types/TypeSale";
 
 type DashboardProps = {
-  data: any;
+  data: TypeSale;
 };
 
 export const Dashboard = ({ data }: DashboardProps) => {
-    const tiposNuevos: Record<string, number> = (data.nuevos?.por_tipo as Record<string, number>) || {};
-    const typeCars = Object.keys(tiposNuevos).map((k) => ({ tipo: k, unidades: tiposNuevos[k] }));
+    const tiposNuevos = (data.nuevos.por_tipo) || {};
+    const typeCars = (Object.keys(tiposNuevos) as (keyof typeof tiposNuevos)[]).map((k) => ({
+      tipo: k,
+      unidades: tiposNuevos[k],
+    }));
     const brandsTop = (data.nuevos?.top_marcas || []).slice(0, 10).map((m: any) => ({ name: m.marca, unidades: m.unidades }));
 
     const lightMedium = data.nuevos.livianos_medianos;
