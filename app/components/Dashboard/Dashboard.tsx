@@ -1,6 +1,7 @@
 import { BarChart, Bar, XAxis, YAxis, Tooltip, CartesianGrid, ResponsiveContainer, Cell } from "recharts";
 import Stats from "../Stats/Stats";
 import { COLORS } from "../../../lib/constants/colors";
+import { toCurrencyCL } from "../../../lib/constants/utils";
 
 type DashboardProps = {
   data: any;
@@ -23,9 +24,9 @@ export const Dashboard = ({ data }: DashboardProps) => {
         </div>
         <br />
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 mb-6">
-          <Stats total={lightMedium} />
-          <Stats total={totalReference} title="Diferencia" />
-          <Stats total={difference} title="Variación" />
+          <Stats total={lightMedium} title="Total Septiembre 2025" />
+          <Stats total={totalReference} title="Total Septiembre 2024" />
+          <Stats total={difference} title="Diferencia" />
         </div>
         <div className="rounded-lg bg-white shadow p-4" style={{ height: 300 }}>
           <ResponsiveContainer width="100%" height="100%">
@@ -33,7 +34,7 @@ export const Dashboard = ({ data }: DashboardProps) => {
               <CartesianGrid strokeDasharray="3 3" />
               <XAxis dataKey="tipo" />
               <YAxis />
-              <Tooltip />
+              <Tooltip formatter={(value: number) => toCurrencyCL(value)} />
               <Bar dataKey="unidades">
                 {typeCars.map((entry: any, index: number) => (
                   <Cell key={`cell-tipo-${index}`} fill={COLORS[index % COLORS.length]} />
@@ -52,7 +53,7 @@ export const Dashboard = ({ data }: DashboardProps) => {
               <CartesianGrid strokeDasharray="3 3" />
               <XAxis type="number" />
               <YAxis dataKey="name" type="category" width={140} />
-              <Tooltip />
+               <Tooltip formatter={(value: number) => toCurrencyCL(value)} />
               <Bar dataKey="unidades">
                 {brandsTop.map((entry: any, index: number) => (
                   <Cell key={`cell-marca-${index}`} fill={COLORS[index % COLORS.length]} />

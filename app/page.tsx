@@ -15,7 +15,7 @@ export default function Page() {
   }, []);
 
   if (!data) return <div className="p-6">Cargando datos...</div>;
-
+  //TODO tipo de data
   return (
     <div className="min-h-screen flex flex-col bg-gray-50">
       <Dashboard

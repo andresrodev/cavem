@@ -5,6 +5,7 @@ import {
 } from "@tanstack/react-table";
 import { useMemo } from "react";
 import { Sale } from "../../../types/Sale";
+import { toCurrencyCL } from "../../../lib/constants/utils";
 
 export const MarketTable = ({ data }: { data: Sale[] }) => {
   const groupedData = useMemo(() => {
@@ -38,12 +39,12 @@ export const MarketTable = ({ data }: { data: Sale[] }) => {
       {
         accessorKey: "septiembre2025",
         header: "Septiembre 2025",
-        cell: (info: any) => info.getValue(),
+        cell: (info: any) => toCurrencyCL(info.getValue()),
       },
       {
         accessorKey: "septiembre2024",
         header: "Septiembre 2024",
-        cell: (info: any) => info.getValue(),
+        cell: (info: any) => toCurrencyCL(info.getValue()),
       },
       {
         accessorKey: "variacion",
@@ -53,12 +54,12 @@ export const MarketTable = ({ data }: { data: Sale[] }) => {
       {
         accessorKey: "acumulado2025",
         header: "Acumulado 2025",
-        cell: (info: any) => info.getValue(),
+         cell: (info: any) => toCurrencyCL(info.getValue()),
       },
       {
         accessorKey: "acumulado2024",
         header: "Acumulado 2024",
-        cell: (info: any) => info.getValue(),
+        cell: (info: any) => toCurrencyCL(info.getValue()),
       },
       {
         accessorKey: "variacionAcumulada",

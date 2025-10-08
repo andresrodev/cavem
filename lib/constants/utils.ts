@@ -1,0 +1,1 @@
+export const toCurrencyCL = (amount: number) => new Intl.NumberFormat("es-CL").format(amount);
