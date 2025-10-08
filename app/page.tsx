@@ -1,11 +1,15 @@
 "use client";
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, CartesianGrid, ResponsiveContainer, Cell } from "recharts";
+import { Stats } from "../components/Stats/Stats";
+import SideBarMenu from "./components/SideBarMenu/SideBarMenu";
 
 type Cavem = any;
 
 export default function Page() {
   const [data, setData] = useState<Cavem | null>(null);
+  // menu state moved to SideBarMenu component
 
   // Paleta de colores
   const COLORS = [
@@ -30,8 +34,9 @@ export default function Page() {
 
   if (!data) return <div className="p-6">Cargando datos...</div>;
 
-  const tiposNuevos = data.nuevos?.por_tipo || {};
+  const tiposNuevos: Record<string, number> = (data.nuevos?.por_tipo as Record<string, number>) || {};
   const tiposArray = Object.keys(tiposNuevos).map((k) => ({ tipo: k, unidades: tiposNuevos[k] }));
+  const totalNuevos = Object.values(tiposNuevos).reduce((a: number, b: number) => a + (Number(b) || 0), 0);
 
   const marcasTop = (data.nuevos?.top_marcas || []).slice(0, 10).map((m: any) => ({ name: m.marca, unidades: m.unidades }));
 
@@ -40,16 +45,30 @@ export default function Page() {
       {/* Header */}
       <header className="bg-white shadow-md py-4 px-6 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <span className="inline-block w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-xl">C</span>
+          <span className="w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-xl">C</span>
           <span className="text-2xl font-bold text-gray-800 tracking-tight">CAVEM Dashboard</span>
         </div>
-        <span className="text-sm text-gray-500">{data.mes}</span>
+
+        <div className="flex items-center gap-4">
+          <SideBarMenu />
+          <span className="hidden sm:inline text-sm text-gray-500">{data.mes}</span>
+        </div>
       </header>
 
       {/* Main content */}
       <main className="flex-1 p-6 max-w-6xl mx-auto w-full">
         <section className="mb-10">
           <h2 className="text-lg font-semibold mb-2 text-gray-700">Distribución por tipo — Livianos y Medianos (Nuevos)</h2>
+           
+
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 mb-6">
+            <Stats total={totalNuevos} />
+            <Stats total={totalNuevos} title="Diferencia" />
+            <Stats total={totalNuevos} title="Variación" />
+          </div>
+          
+
+
           <div className="rounded-lg bg-white shadow p-4" style={{ height: 300 }}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={tiposArray}>
