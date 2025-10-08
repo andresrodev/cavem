@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import { MENU_ITEMS } from "../../../lib/constants/menu";
 
 export default function SideBarMenu() {
   const [open, setOpen] = useState(false);
@@ -46,26 +47,20 @@ export default function SideBarMenu() {
 
             <nav>
               <ul className="flex flex-col">
-                <li>
-                  <Link href="/" className="block px-3 py-2 rounded hover:bg-gray-100" onClick={() => setOpen(false)}>
-                    Inicio
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/about" className="block px-3 py-2 rounded hover:bg-gray-100" onClick={() => setOpen(false)}>
-                    About
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/settings" className="block px-3 py-2 rounded hover:bg-gray-100" onClick={() => setOpen(false)}>
-                    Settings
-                  </Link>
-                </li>
+                {
+                    MENU_ITEMS.map((item) => (
+                        <li key={item.path}>
+                          <Link href={item.path} className="block px-3 py-2 rounded hover:bg-gray-100" onClick={() => setOpen(false)}>
+                            {item.name}
+                          </Link>
+                        </li>
+                    ))
+                }
               </ul>
             </nav>
 
             <div className="mt-auto text-sm text-gray-500 pt-6 border-t">
-              © {new Date().getFullYear()} CAVEM
+              {new Date().getFullYear()}
             </div>
           </aside>
         </div>
